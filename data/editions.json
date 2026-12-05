@@ -1,3 +1,50 @@
 {
-  "editions": []
+  "editions": [
+    {
+      "date": "2026-12-05",
+      "updated": "2026-12-05T05:40:51.065374+00:00",
+      "sections": {
+        "India": [],
+        "World": [
+          {
+            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+            "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-05T03:57:42+00:00"
+          },
+          {
+            "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+            "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-05T03:48:08+00:00"
+          },
+          {
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-05T03:44:06+00:00"
+          },
+          {
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-05T02:34:15+00:00"
+          },
+          {
+            "title": "The biggest revelations of Jensen Huang's week in Washington",
+            "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-05T02:08:26+00:00"
+          }
+        ],
+        "Technology": [],
+        "Business": []
+      }
+    }
+  ]
 }
