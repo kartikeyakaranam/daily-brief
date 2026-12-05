@@ -19,13 +19,10 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "editions.json"
 IST = ZoneInfo("Asia/Kolkata")
 SOURCES = {
-    "India": [("The Indian Express", "https://indianexpress.com/section/india/feed/")],
-    "World": [
-        ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-        ("The Indian Express", "https://indianexpress.com/section/world/feed/"),
-    ],
-    "Technology": [("The Indian Express", "https://indianexpress.com/section/technology/feed/")],
-    "Business": [("The Indian Express", "https://indianexpress.com/section/business/feed/")],
+    "India": [("BBC News", "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml")],
+    "World": [("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml")],
+    "Technology": [("BBC News", "https://feeds.bbci.co.uk/news/technology/rss.xml")],
+    "Business": [("BBC News", "https://feeds.bbci.co.uk/news/business/rss.xml")],
 }
 PER_SECTION = 5
 
