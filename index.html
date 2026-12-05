@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="A calm, once-a-day selection of stories from India and around the world.">
+  <title>The Daily Brief — A quieter way to catch up</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topline"><span>ONE EDITION A DAY</span><span>INDIA · WORLD · TECHNOLOGY · BUSINESS</span></div>
+  <header class="masthead">
+    <div class="brand">THE DAILY BRIEF<span class="brand-dot">.</span></div>
+    <p>A quieter way to catch up.</p>
+  </header>
+  <div class="edition-bar"><span id="edition-date">Your daily edition</span><span id="edition-status">Published each morning · India time</span></div>
+  <main>
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="eyebrow"><span class="sun">✳</span> YOUR MORNING, IN PERSPECTIVE</div>
+      <h1 id="intro-title">The news, <em>without the noise.</em></h1>
+      <p>One thoughtful reading list each day. A few minutes to see what happened, with a direct path to every original story.</p>
+      <a class="start" href="#stories">Read today’s edition <span aria-hidden="true">↗</span></a>
+    </section>
+    <div class="content-layout" id="stories">
+      <div class="stories-column" id="sections"><p class="loading">Loading the latest edition…</p></div>
+      <aside class="sidebar" aria-label="About this edition">
+        <div class="aside-card"><span class="eyebrow">THE IDEA</span><h2>Less scrolling.<br>More understanding.</h2><p>We collect brief descriptions from source feeds once each morning. Open an original article whenever you want the full story.</p></div>
+        <div class="aside-card archive-card"><span class="eyebrow">PAST EDITIONS</span><label for="archive">Choose a date</label><select id="archive" aria-label="Choose an edition"></select><p>Past editions are kept for 30 days.</p></div>
+        <div class="aside-note">Source descriptions and headlines belong to their publishers. Every story links to the original reporting.</div>
+      </aside>
+    </div>
+  </main>
+  <footer><span>THE DAILY BRIEF<span class="brand-dot">.</span></span><span>Made for a calmer daily reading habit.</span><a href="#intro-title">Back to top ↑</a></footer>
+</body>
+</html>
