@@ -28,25 +28,24 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Initialize SHA-256 checkout
-        run: git init --object-format=sha256
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          persist-credentials: true
+      - name: Clone SHA-256 repository
+        run: git clone --depth=1 "https://github.com/${{ github.repository }}.git" .
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Gather today's stories
         run: python3 scripts/build_edition.py
       - name: Save the archive
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/editions.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update daily edition'
-            git push
+            gh auth setup-git
+            git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
