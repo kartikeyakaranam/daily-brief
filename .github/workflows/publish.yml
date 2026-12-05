@@ -28,6 +28,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Initialize SHA-256 checkout
+        run: git init --object-format=sha256
       - uses: actions/checkout@v4
         with:
           ref: main
