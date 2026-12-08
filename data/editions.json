@@ -1,6 +1,160 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "updated": "2026-12-08T13:41:16.688897+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
+            "summary": "The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai.",
+            "url": "https://www.bbc.co.uk/videos/cq742r81de3wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T12:46:45+00:00"
+          },
+          {
+            "title": "Foreign investors return to India but its economy faces fresh challenges",
+            "summary": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
+            "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T00:20:08+00:00"
+          },
+          {
+            "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+            "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+            "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-07T11:11:22+00:00"
+          },
+          {
+            "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+            "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+            "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-07T09:15:47+00:00"
+          },
+          {
+            "title": "India wants to be a chip powerhouse. What's standing in its way?",
+            "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+            "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-07T00:28:13+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+            "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire.",
+            "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T13:39:51+00:00"
+          },
+          {
+            "title": "Far right takes power in German state for first time since World War Two",
+            "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T12:47:17+00:00"
+          },
+          {
+            "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+            "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+            "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T12:34:08+00:00"
+          },
+          {
+            "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+            "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T12:18:11+00:00"
+          },
+          {
+            "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+            "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T11:35:44+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+            "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+            "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T10:17:17+00:00"
+          },
+          {
+            "title": "Seven key questions about the UK's social media ban for under-16s",
+            "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T09:59:39+00:00"
+          },
+          {
+            "title": "Social media to be banned for under-16s from May",
+            "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+            "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-07T22:30:03+00:00"
+          },
+          {
+            "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+            "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+            "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-07T21:16:30+00:00"
+          },
+          {
+            "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+            "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+            "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-07T10:47:52+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+            "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+            "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T13:37:16+00:00"
+          },
+          {
+            "title": "Donald Trump given NBA championship ring",
+            "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
+            "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T12:59:47+00:00"
+          },
+          {
+            "title": "Tories pledge to scrap stamp duty on shares for most companies",
+            "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T12:40:14+00:00"
+          },
+          {
+            "title": "India to release bulk whisky held in trade tariff row",
+            "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+            "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T11:13:22+00:00"
+          },
+          {
+            "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+            "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+            "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T08:53:27+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-07",
       "updated": "2026-12-07T12:05:43.667357+00:00",
       "sections": {
