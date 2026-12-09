@@ -1,6 +1,153 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "updated": "2026-12-09T15:29:33.970627+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "A resurgence for the soap that grows on trees",
+            "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T00:00:08+00:00"
+          },
+          {
+            "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
+            "summary": "The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai.",
+            "url": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T14:47:51+00:00"
+          },
+          {
+            "title": "India to release bulk whisky held in trade tariff row",
+            "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+            "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T11:13:22+00:00"
+          },
+          {
+            "title": "Foreign investors return to India but its economy faces fresh challenges",
+            "summary": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
+            "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T00:20:08+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+            "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+            "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T14:14:29+00:00"
+          },
+          {
+            "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+            "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T14:04:52+00:00"
+          },
+          {
+            "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+            "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T13:08:04+00:00"
+          },
+          {
+            "title": "Iran in public shutdown over flu outbreak and gas shortages",
+            "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+            "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T12:49:43+00:00"
+          },
+          {
+            "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+            "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+            "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T12:16:54+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+            "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T13:09:45+00:00"
+          },
+          {
+            "title": "TikTok first company to be fined under Australia's social media ban",
+            "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+            "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T11:01:36+00:00"
+          },
+          {
+            "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+            "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+            "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T10:44:41+00:00"
+          },
+          {
+            "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+            "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+            "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T06:25:30+00:00"
+          },
+          {
+            "title": "Tech Life",
+            "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+            "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-08T21:00:00+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+            "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+            "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T15:05:02+00:00"
+          },
+          {
+            "title": "How could you get a £10 Christmas bonus?",
+            "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
+            "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T14:56:28+00:00"
+          },
+          {
+            "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+            "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+            "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T14:44:10+00:00"
+          },
+          {
+            "title": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
+            "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+            "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T14:31:30+00:00"
+          },
+          {
+            "title": "L&G confirms it will lose more than 300 staff",
+            "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+            "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T11:17:27+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-08",
       "updated": "2026-12-08T13:41:16.688897+00:00",
       "sections": {
