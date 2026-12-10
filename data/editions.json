@@ -1,6 +1,153 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "updated": "2026-12-10T17:19:22.588782+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+            "summary": "Protests are planned during his first official visit since a row over the murder of a Sikh separatist.",
+            "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T12:21:28+00:00"
+          },
+          {
+            "title": "Elephants join search for Indian tiger on the loose for six days",
+            "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+            "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T09:53:36+00:00"
+          },
+          {
+            "title": "Indian state races to fight spread of deadly Nipah virus",
+            "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T07:08:53+00:00"
+          },
+          {
+            "title": "A resurgence for the soap that grows on trees",
+            "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-09T00:00:08+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "How much crime is there on the New York City subway?",
+            "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+            "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T16:46:44+00:00"
+          },
+          {
+            "title": "What can Germany's far-right AfD do with its new power in east?",
+            "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+            "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T16:12:12+00:00"
+          },
+          {
+            "title": "ChatGPT spots man is having stroke in chat about tech support",
+            "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+            "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T16:09:02+00:00"
+          },
+          {
+            "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+            "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+            "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T15:21:37+00:00"
+          },
+          {
+            "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+            "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+            "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T14:49:33+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+            "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+            "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T13:26:22+00:00"
+          },
+          {
+            "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+            "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+            "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T11:25:53+00:00"
+          },
+          {
+            "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+            "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T10:10:25+00:00"
+          },
+          {
+            "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+            "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+            "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T08:18:07+00:00"
+          },
+          {
+            "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+            "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+            "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T03:04:24+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+            "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T15:32:07+00:00"
+          },
+          {
+            "title": "Gatwick Airport announces £7bn investment",
+            "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T14:54:14+00:00"
+          },
+          {
+            "title": "US inflation steady at 3.7% - here's what is happening with prices",
+            "summary": "US inflation eased slightly in November due to lower petrol prices.",
+            "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T14:37:50+00:00"
+          },
+          {
+            "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+            "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+            "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T14:17:21+00:00"
+          },
+          {
+            "title": "Politicians approve budget 'to steady ship'",
+            "summary": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
+            "url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-10T13:11:28+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-09",
       "updated": "2026-12-09T15:29:33.970627+00:00",
       "sections": {
