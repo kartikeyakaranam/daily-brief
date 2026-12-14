@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "updated": "2026-12-14T17:58:49.090897+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+            "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T07:54:07+00:00"
+          },
+          {
+            "title": "Race to find survivors as dozens feared trapped in India coal mine",
+            "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+            "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T06:57:45+00:00"
+          },
+          {
+            "title": "Should India's bank customers be worried about their money?",
+            "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+            "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-13T23:34:11+00:00"
+          },
+          {
+            "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+            "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-13T03:36:30+00:00"
+          },
+          {
+            "title": "Escaped tiger recaptured alive in India after a week on loose",
+            "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+            "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-13T02:25:54+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+            "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+            "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T17:53:53+00:00"
+          },
+          {
+            "title": "Japanese choose 'storm' as nation's word of the year",
+            "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+            "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T17:17:00+00:00"
+          },
+          {
+            "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+            "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T16:23:19+00:00"
+          },
+          {
+            "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+            "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T16:03:02+00:00"
+          },
+          {
+            "title": "At least 13 killed in armed attack in Colombia, president says",
+            "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+            "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T15:59:13+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "UK must build more data centres to support AI, says ex-PM Blair",
+            "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+            "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T15:57:56+00:00"
+          },
+          {
+            "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+            "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+            "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T12:53:07+00:00"
+          },
+          {
+            "title": "Anthropic boss says 'we don't know how' AI models work",
+            "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+            "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T04:45:19+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+            "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+            "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T17:52:09+00:00"
+          },
+          {
+            "title": "Trade wars, real wars and the economics of the G20",
+            "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+            "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T15:44:55+00:00"
+          },
+          {
+            "title": "What's happening with BP's sell-off in the North Sea?",
+            "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+            "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T14:38:35+00:00"
+          },
+          {
+            "title": "Woman wins a shop rent-free for a year",
+            "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and cities up and down the…",
+            "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T12:59:11+00:00"
+          },
+          {
+            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+            "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+            "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-14T12:31:22+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-13",
       "updated": "2026-12-13T16:40:28.637899+00:00",
       "sections": {
