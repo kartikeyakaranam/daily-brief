@@ -1,6 +1,160 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "updated": "2026-12-15T22:08:39.957496+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "Top court asks for Air India crash report to be submitted confidentially",
+            "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+            "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T11:29:12+00:00"
+          },
+          {
+            "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+            "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+            "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T10:00:20+00:00"
+          },
+          {
+            "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+            "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+            "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T07:53:41+00:00"
+          },
+          {
+            "title": "US signs trade deals with Vietnam and India at G20",
+            "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+            "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T04:05:57+00:00"
+          },
+          {
+            "title": "How India became the world's 'protest capital'",
+            "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+            "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T00:31:52+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+            "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T21:32:38+00:00"
+          },
+          {
+            "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+            "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+            "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T19:32:53+00:00"
+          },
+          {
+            "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+            "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+            "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T18:22:58+00:00"
+          },
+          {
+            "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+            "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+            "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T17:42:03+00:00"
+          },
+          {
+            "title": "UN decries Haiti raids that killed nearly 300 people",
+            "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+            "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T17:32:27+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Tech Life",
+            "summary": "A music streaming platform is banning fully AI-generated content.",
+            "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T21:00:00+00:00"
+          },
+          {
+            "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+            "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+            "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T18:02:43+00:00"
+          },
+          {
+            "title": "Tesla's self-driving system approved for whole of EU",
+            "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T14:06:38+00:00"
+          },
+          {
+            "title": "Dangerous AI incident could be weeks away, warns PM",
+            "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+            "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T13:21:46+00:00"
+          },
+          {
+            "title": "Will the Nvidia scandal help rival chip makers?",
+            "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+            "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T00:03:13+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Credit union closes as members' savings returned",
+            "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T20:12:06+00:00"
+          },
+          {
+            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+            "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+            "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T16:46:39+00:00"
+          },
+          {
+            "title": "Families rethink festive spend as budgets tighten",
+            "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T15:59:28+00:00"
+          },
+          {
+            "title": "Mis-sold car finance scheme scrapped - what happens now?",
+            "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+            "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T15:22:51+00:00"
+          },
+          {
+            "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+            "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+            "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T15:14:24+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-14",
       "updated": "2026-12-14T17:58:49.090897+00:00",
       "sections": {
