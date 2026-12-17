@@ -1,6 +1,160 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "updated": "2026-12-17T08:51:32.614293+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+            "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+            "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T06:22:05+00:00"
+          },
+          {
+            "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+            "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+            "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T01:42:43+00:00"
+          },
+          {
+            "title": "Baker becomes IPL's most expensive England player",
+            "summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-16T09:14:47+00:00"
+          },
+          {
+            "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+            "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+            "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-16T00:42:39+00:00"
+          },
+          {
+            "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+            "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+            "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-15T17:34:50+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Trump vetoes Epstein files bill minutes before deadline",
+            "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+            "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T08:39:29+00:00"
+          },
+          {
+            "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+            "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+            "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T08:37:35+00:00"
+          },
+          {
+            "title": "Nigeria hit by nationwide blackout after power grid collapse",
+            "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T08:13:32+00:00"
+          },
+          {
+            "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+            "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+            "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T07:58:48+00:00"
+          },
+          {
+            "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+            "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+            "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T07:52:54+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+            "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+            "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T03:28:01+00:00"
+          },
+          {
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+            "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T02:23:09+00:00"
+          },
+          {
+            "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+            "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+            "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T01:19:32+00:00"
+          },
+          {
+            "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+            "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+            "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T00:18:13+00:00"
+          },
+          {
+            "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+            "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-16T21:15:58+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Poundland saved in last-minute rescue deal",
+            "summary": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+            "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T08:26:10+00:00"
+          },
+          {
+            "title": "What we know about Andy Burnham's 10-year plan",
+            "summary": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+            "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T07:10:05+00:00"
+          },
+          {
+            "title": "'Life saver' soft play centres close as costs rise",
+            "summary": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+            "url": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T06:31:34+00:00"
+          },
+          {
+            "title": "Rising food prices deepen pressure on families",
+            "summary": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+            "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T06:15:52+00:00"
+          },
+          {
+            "title": "'The moment I realised I couldn't feed my family'",
+            "summary": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+            "url": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T06:09:28+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-16",
       "updated": "2026-12-16T13:44:26.589028+00:00",
       "sections": {
