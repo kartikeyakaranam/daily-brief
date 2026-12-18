@@ -1,6 +1,160 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "updated": "2026-12-18T08:45:31.501136+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "India mine blast toll rises to 42 as search for missing workers continues",
+            "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+            "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T06:13:25+00:00"
+          },
+          {
+            "title": "Two Indian sailors missing after fire breaks out on tanker off Djibouti's coast",
+            "summary": "Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti.",
+            "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T14:42:20+00:00"
+          },
+          {
+            "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
+            "summary": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T08:47:00+00:00"
+          },
+          {
+            "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+            "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+            "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T06:22:05+00:00"
+          },
+          {
+            "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+            "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+            "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T01:42:43+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+            "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T08:22:27+00:00"
+          },
+          {
+            "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+            "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T08:12:12+00:00"
+          },
+          {
+            "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+            "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+            "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T08:07:32+00:00"
+          },
+          {
+            "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+            "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T07:48:21+00:00"
+          },
+          {
+            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+            "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+            "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T07:06:04+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Crypto thefts soar past $9bn to new high, researchers say",
+            "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+            "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T02:13:28+00:00"
+          },
+          {
+            "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+            "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T00:32:48+00:00"
+          },
+          {
+            "title": "Amazon versus Walmart – the race for faster delivery",
+            "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+            "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T00:02:50+00:00"
+          },
+          {
+            "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+            "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+            "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T23:22:33+00:00"
+          },
+          {
+            "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+            "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T14:03:48+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Grand Theft Auto VI release boosts UK retail sales",
+            "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+            "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T08:29:59+00:00"
+          },
+          {
+            "title": "'Judge me on the cost of living' says PM",
+            "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+            "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T06:00:23+00:00"
+          },
+          {
+            "title": "Why some cyclists run red lights - and what could stop them",
+            "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+            "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T00:01:55+00:00"
+          },
+          {
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T20:47:12+00:00"
+          },
+          {
+            "title": "Christmas joy for Poundland workers after jobs are saved",
+            "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+            "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-17T18:35:47+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-17",
       "updated": "2026-12-17T08:51:32.614293+00:00",
       "sections": {
