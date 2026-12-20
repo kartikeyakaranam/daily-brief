@@ -1,6 +1,132 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "updated": "2026-12-20T08:44:20.912693+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "A little boy's thank you letter takes this Indian film to Oscars",
+            "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+            "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-19T00:01:55+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Dozens injured as Israel anti-government protests turn violent",
+            "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T05:48:41+00:00"
+          },
+          {
+            "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+            "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T05:26:43+00:00"
+          },
+          {
+            "title": "Vance calls out hecklers as he's booed at conservative conference",
+            "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T04:15:07+00:00"
+          },
+          {
+            "title": "Serbia seeks international help to investigate factory explosion",
+            "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+            "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T02:00:53+00:00"
+          },
+          {
+            "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+            "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+            "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T01:15:27+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "I asked an AI bot to make my phone calls. Here's what happened",
+            "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+            "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T00:40:33+00:00"
+          },
+          {
+            "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+            "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+            "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-19T23:05:29+00:00"
+          },
+          {
+            "title": "Tech Now",
+            "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+            "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-19T01:00:00+00:00"
+          },
+          {
+            "title": "007 will return - James Bond game sequel revealed to be in the works",
+            "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+            "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T18:08:57+00:00"
+          },
+          {
+            "title": "We have never seen this many cyber-attacks. This is why they're happening",
+            "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-18T16:25:48+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "BBQ was used to heat home, fire service says",
+            "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+            "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T07:40:58+00:00"
+          },
+          {
+            "title": "The food banks relieving Christmas anxiety",
+            "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-20T06:47:12+00:00"
+          },
+          {
+            "title": "Late Christmas shopping surge 'essential' says retail association",
+            "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+            "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-19T09:01:46+00:00"
+          },
+          {
+            "title": "Is it still affordable to study in Bristol?",
+            "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+            "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-19T07:20:07+00:00"
+          },
+          {
+            "title": "Flat owners complain about 'unfair' service charges",
+            "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-19T07:12:39+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-19",
       "updated": "2026-12-19T08:33:20.062076+00:00",
       "sections": {
