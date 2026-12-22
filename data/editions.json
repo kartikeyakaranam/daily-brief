@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "updated": "2026-12-22T09:32:25.122848+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+            "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T07:53:04+00:00"
+          },
+          {
+            "title": "India bans foreigners from joining anti-government protests",
+            "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+            "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T07:46:08+00:00"
+          },
+          {
+            "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+            "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T23:06:49+00:00"
+          },
+          {
+            "title": "Stokes named Kolkata Knight Riders captain",
+            "summary": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T15:34:29+00:00"
+          },
+          {
+            "title": "Drugs and drones spark fear in India",
+            "summary": "As the winter sun set over Attari, a village in the northern Indian state of Punjab less than a mile from the main India-Pakistan border crossing, hundreds of tourists gathered to watch the daily flag-lowering ceremony.",
+            "url": "https://www.bbc.co.uk/news/videos/cky88xlxg3xdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T07:51:32+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T06:54:51+00:00"
+          },
+          {
+            "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+            "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+            "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T06:00:17+00:00"
+          },
+          {
+            "title": "US passes bill to ban prediction market bets on death and war",
+            "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+            "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T02:55:57+00:00"
+          },
+          {
+            "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+            "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+            "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T00:34:03+00:00"
+          },
+          {
+            "title": "Why Canada is asking citizens to keep cash on hand",
+            "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+            "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T23:02:47+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+            "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+            "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T22:46:57+00:00"
+          },
+          {
+            "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+            "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T20:46:23+00:00"
+          },
+          {
+            "title": "China vows measures against US laws to restrict AI chip exports",
+            "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-21T15:54:41+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+            "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+            "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T09:12:49+00:00"
+          },
+          {
+            "title": "UK government borrows less than expected in November",
+            "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+            "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T08:59:14+00:00"
+          },
+          {
+            "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+            "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+            "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T07:28:17+00:00"
+          },
+          {
+            "title": "Families to miss out on free Christmas holiday clubs",
+            "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
+            "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T06:16:27+00:00"
+          },
+          {
+            "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+            "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-22T00:01:13+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-21",
       "updated": "2026-12-21T09:39:02.766632+00:00",
       "sections": {
