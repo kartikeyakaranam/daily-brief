@@ -1,6 +1,132 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "updated": "2026-12-29T09:59:40.043883+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+            "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T00:02:30+00:00"
+          },
+          {
+            "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+            "summary": "Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.",
+            "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-28T10:32:44+00:00"
+          },
+          {
+            "title": "Indian courts have more than 50 million pending cases - can AI help?",
+            "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+            "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-28T00:20:31+00:00"
+          },
+          {
+            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+            "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+            "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-27T22:37:54+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+            "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+            "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T09:13:04+00:00"
+          },
+          {
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T05:18:53+00:00"
+          },
+          {
+            "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+            "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+            "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T05:11:42+00:00"
+          },
+          {
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T02:49:28+00:00"
+          },
+          {
+            "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+            "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+            "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T01:41:10+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+            "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+            "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T01:44:59+00:00"
+          },
+          {
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-28T03:37:58+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Man who sofa surfed for two years calls for housing action",
+            "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+            "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T07:10:17+00:00"
+          },
+          {
+            "title": "Cost of living increases debt concerns",
+            "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T06:28:44+00:00"
+          },
+          {
+            "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+            "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-28T09:25:52+00:00"
+          },
+          {
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-28T08:29:23+00:00"
+          },
+          {
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-27T19:16:26+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-28",
       "updated": "2026-12-28T10:21:56.983856+00:00",
       "sections": {
