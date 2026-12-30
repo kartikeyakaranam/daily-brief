@@ -1,6 +1,132 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "updated": "2026-12-30T09:52:37.493284+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "India's biggest corporate feuds that went public in 2026",
+            "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T01:40:10+00:00"
+          },
+          {
+            "title": "One dead and five injured after California Sikh temple shooting",
+            "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+            "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T14:27:41+00:00"
+          },
+          {
+            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+            "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T00:02:30+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+            "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+            "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T08:25:19+00:00"
+          },
+          {
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T07:34:28+00:00"
+          },
+          {
+            "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+            "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+            "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T07:09:20+00:00"
+          },
+          {
+            "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+            "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T06:10:02+00:00"
+          },
+          {
+            "title": "'The space mission that's kept me awake at night'",
+            "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+            "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T06:05:25+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T03:43:45+00:00"
+          },
+          {
+            "title": "Tech Life",
+            "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+            "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T20:30:00+00:00"
+          },
+          {
+            "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+            "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+            "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T01:44:59+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Young people have 'important part' in politics",
+            "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+            "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T06:38:21+00:00"
+          },
+          {
+            "title": "The end of the world? Why some experts are worried - and others aren't",
+            "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+            "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T01:03:49+00:00"
+          },
+          {
+            "title": "Discount retailer Poundstretcher on brink of administration",
+            "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+            "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T16:18:28+00:00"
+          },
+          {
+            "title": "Man who sofa surfed for two years calls for housing action",
+            "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+            "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T07:10:17+00:00"
+          },
+          {
+            "title": "Cost of living increases debt concerns",
+            "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T06:28:44+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-29",
       "updated": "2026-12-29T09:59:40.043883+00:00",
       "sections": {
