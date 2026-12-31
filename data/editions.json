@@ -1,6 +1,139 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "updated": "2026-12-31T09:51:40.262132+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "The 'quiet' Indian films that made a mark in 2026",
+            "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T23:17:53+00:00"
+          },
+          {
+            "title": "India's biggest corporate feuds that went public in 2026",
+            "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T01:40:10+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "Dozens feared dead after avalanche buries Kashmir village",
+            "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T09:34:08+00:00"
+          },
+          {
+            "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+            "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T08:35:33+00:00"
+          },
+          {
+            "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+            "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+            "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T08:27:19+00:00"
+          },
+          {
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T07:20:23+00:00"
+          },
+          {
+            "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+            "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T06:49:42+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T01:52:39+00:00"
+          },
+          {
+            "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T18:02:06+00:00"
+          },
+          {
+            "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+            "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T15:32:19+00:00"
+          },
+          {
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T10:47:35+00:00"
+          },
+          {
+            "title": "Tech Life",
+            "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+            "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-29T20:30:00+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Household energy bills forecast to fall in spring - but by just 1%",
+            "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+            "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T09:21:59+00:00"
+          },
+          {
+            "title": "Bet365 boss gets £276m payout but profits fall",
+            "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T08:11:04+00:00"
+          },
+          {
+            "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+            "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+            "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T00:07:05+00:00"
+          },
+          {
+            "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+            "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T16:27:31+00:00"
+          },
+          {
+            "title": "Young people have 'important part' in politics",
+            "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+            "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T06:38:21+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-30",
       "updated": "2026-12-30T09:52:37.493284+00:00",
       "sections": {
