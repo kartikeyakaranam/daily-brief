@@ -1,6 +1,125 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "updated": "2027-01-01T10:12:04.350109+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+            "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T10:06:43+00:00"
+          },
+          {
+            "title": "The 'quiet' Indian films that made a mark in 2026",
+            "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T23:17:53+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "US working to get stranded Americans out of Cuba, Trump says",
+            "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T10:08:20+00:00"
+          },
+          {
+            "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+            "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+            "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T06:13:43+00:00"
+          },
+          {
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T04:10:27+00:00"
+          },
+          {
+            "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+            "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+            "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T02:52:11+00:00"
+          },
+          {
+            "title": "California's Rose Parade postponed for first time ever over relentless storm",
+            "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+            "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T02:43:08+00:00"
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T07:20:23+00:00"
+          },
+          {
+            "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+            "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-31T01:52:39+00:00"
+          },
+          {
+            "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2026-12-30T18:02:06+00:00"
+          }
+        ],
+        "Business": [
+          {
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T09:24:42+00:00"
+          },
+          {
+            "title": "Energy bills are soaring - here are four things you can do",
+            "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+            "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T09:15:44+00:00"
+          },
+          {
+            "title": "It's now easier to end a subscription - here's how to do it",
+            "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+            "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T08:59:50+00:00"
+          },
+          {
+            "title": "Why it's getting easier to end your subscriptions",
+            "summary": "",
+            "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T06:41:47+00:00"
+          },
+          {
+            "title": "Could you be entitled to a £100 energy payment?",
+            "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+            "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T06:18:08+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-31",
       "updated": "2026-12-31T09:51:40.262132+00:00",
       "sections": {
