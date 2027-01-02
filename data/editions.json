@@ -1,6 +1,110 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "updated": "2027-01-02T09:35:10.706069+00:00",
+      "sections": {
+        "India": [
+          {
+            "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+            "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+            "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T22:23:24+00:00"
+          },
+          {
+            "title": "Kashmir avalanches kill at least 72 people",
+            "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T18:29:39+00:00"
+          },
+          {
+            "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+            "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T17:37:50+00:00"
+          }
+        ],
+        "World": [
+          {
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-02T09:33:32+00:00"
+          },
+          {
+            "title": "Smokejumping and other unusual career paths to new US Congress",
+            "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+            "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-02T08:45:58+00:00"
+          },
+          {
+            "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+            "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+            "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-02T06:53:12+00:00"
+          },
+          {
+            "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+            "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-02T06:01:22+00:00"
+          },
+          {
+            "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+            "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+            "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-02T03:28:53+00:00"
+          }
+        ],
+        "Technology": [],
+        "Business": [
+          {
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T10:43:50+00:00"
+          },
+          {
+            "title": "Energy bills are soaring - here are four things you can do",
+            "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+            "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T09:15:44+00:00"
+          },
+          {
+            "title": "It's now easier to end a subscription - here's how to do it",
+            "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+            "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T08:59:50+00:00"
+          },
+          {
+            "title": "Why it's getting easier to end your subscriptions",
+            "summary": "",
+            "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T06:41:47+00:00"
+          },
+          {
+            "title": "Could you be entitled to a £100 energy payment?",
+            "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+            "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "published": "2027-01-01T06:18:08+00:00"
+          }
+        ]
+      }
+    },
+    {
       "date": "2027-01-01",
       "updated": "2027-01-01T10:12:04.350109+00:00",
       "sections": {
